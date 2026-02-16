@@ -1,4 +1,4 @@
-# 📱 Aplikasi Expo-Days
+# 📱 Aplikasi-Lab-AKB
 
 Pembelajaran Pertemuan:
 1. Aplikasi sederhana berbasis React Native dengan Expo yang menampilkan layout dasar serta bentuk segitiga kustom menggunakan komponen `View`. Cocok untuk belajar dasar-dasar styling dan struktur project React Native dengan TypeScript.
@@ -31,8 +31,8 @@ Pembelajaran Pertemuan:
 
 ```bash
 # Clone repository ini
-git clone https://github.com/username-kamu/expo-days-app.git
-cd expo-days-app
+git clone https://github.com/username-kamu/LAB-AKB-APP.git
+cd LAB-AKB-APP
 
 # Install semua dependency
 npm install
